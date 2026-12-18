@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.webp" alt="JWaypoints: Set a waypoint. Follow the arrow." width="100%">
+  <img src="banner.webp" alt="JWaypoints: Set a waypoint. Follow the arrow." width="100%">
 </p>
 
 JWaypoints is a waypoint plugin for Paper servers. Players save locations and pick one to follow. A floating arrow made of real blocks then points the way, in first person or in F5, with a distance bar, arrival sounds and particles.
